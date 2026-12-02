@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Assignment 3</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <button class="hamburger" onclick="document.querySelector('.main-nav').classList.toggle('open')">☰</button>
+    <div class="logo">M<span>dn</span></div>
+    <nav class="main-nav">
+      <a href="#">HTML</a><a href="#" class="active-link">CSS</a><a href="#">JavaScript</a>
+      <a href="#">Web APIs</a><a href="#">Learn</a><a href="#">Tools</a>
+      <a href="#">About</a><a href="#">Blog</a>
+    </nav>
+    <div class="top-actions">
+      <button class="lang-btn">English (US)</button>
+      <button class="theme-btn">◐ Theme</button>
+      <button class="theme-btn">🔍</button>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+
+  <!-- LEFT SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <input class="filter" placeholder="Filter">
+    <p class="side-title">CSS</p>
+    <ul>
+      <li class="active">Guides</li>
+      <li>Modules</li>
+      <li>Anchor positioning</li>
+      <li>Animations</li>
+      <li>Backgrounds and borders</li>
+      <li>Borders and box decorations</li>
+      <li>Box alignment</li>
+      <li>Box model</li>
+      <li>Colors</li>
+      <li>Columns</li>
+    </ul>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="content">
+    <button class="mobile-sidebar-btn" onclick="document.getElementById('sidebar').classList.toggle('open')">☰ Menu</button>
+    <div class="breadcrumb">Web &gt; CSS</div>
+
+    <h1>CSS: Cascading Style Sheets</h1>
+    <p><b>Cascading Style Sheets (CSS)</b> is a stylesheet language used to describe the presentation of a document written in HTML or XML (including XML dialects such as SVG, MathML or XHTML). CSS describes how elements should be rendered on screen, on paper, in speech, or on other media.</p>
+    <p>CSS is among the core languages of the <b>open web</b> and is standardized across web browsers according to W3C specifications.</p>
+    <p>Previously, development of various parts of CSS specification was done synchronously, which allowed the versioning of the latest recommendations. CSS modules now have version numbers, or levels, such as CSS Color Module Level 5.</p>
+
+    <h2 id="beginner">Beginner's tutorials</h2>
+    <p>Our learn web development core modules contain modern, up-to-date tutorials covering CSS fundamentals.</p>
+
+    <div class="card">
+      <h3><a href="#">Your first website: Styling the content</a></h3>
+      <p>This article provides a brief tour of what CSS is and how to use it, aimed at people who are completely new to web development.</p>
+    </div>
+    <div class="card">
+      <h3><a href="#">CSS styling basics</a></h3>
+      <p>This module provides all the CSS fundamentals you'll need to start learning the technology effectively, including syntax, features, and techniques.</p>
+    </div>
+    <div class="card">
+      <h3><a href="#">CSS text styling</a></h3>
+      <p>Here we look at CSS text fundamentals including setting font, boldness, italics, line and letter spacing, and drop shadows.</p>
+    </div>
+    <div class="card">
+      <h3><a href="#">CSS layout</a></h3>
+      <p>This module looks at floats, positioning, other modern layout tools, and building responsive designs that will adapt to different devices, screen sizes, and resolutions.</p>
+    </div>
+
+    <h2 id="guides">Guides</h2>
+    <p>CSS guides are organized by modules and are there to help you learn what you can achieve using CSS. Browse the complete list at CSS guides, which includes topics such as:</p>
+    <ul class="list">
+      <li>CSS syntax including declarations and rulesets</li>
+      <li>Specificity, inheritance, and cascade</li>
+      <li>Nesting, scoping and shadow parts</li>
+      <li>Media and container queries</li>
+      <li>Numeric and textual data types</li>
+      <li>Box model and margin collapse</li>
+      <li>Containing block</li>
+      <li>Flexible box, multi-column and grid layouts</li>
+      <li>Animations, transitions, and transforms</li>
+    </ul>
+
+    <h2 id="howto">How to</h2>
+    <div class="card">
+      <h3><a href="#">CSS layout cookbook</a></h3>
+      <p>Recipes for common layout patterns you might need to implement in your sites. These recipes provide code you can use as a starting point.</p>
+    </div>
+
+    <h2 id="tools">Tools</h2>
+    <ul class="list">
+      <li><a href="#">CSS Validator</a> — Check if your CSS is valid</li>
+      <li><a href="#">Color picker</a> — Pick a color in any CSS color space</li>
+      <li><a href="#">Box-shadow generator</a> — Add box-shadow effects</li>
+    </ul>
+
+    <h2 id="reference">Reference</h2>
+    <p>Browse the complete CSS reference documentation.</p>
+    <ul class="list">
+      <li><a href="#">CSS properties</a> — Reference for all CSS properties</li>
+      <li><a href="#">CSS selectors</a> — Reference for CSS selectors, combinators, pseudo-classes</li>
+      <li><a href="#">CSS at-rules</a> — Reference for at-rules including media queries</li>
+    </ul>
+
+    <h2 id="seealso">See also</h2>
+    <p>Web languages to which CSS is applied: HTML, SVG, MathML, XHTML, and XML.</p>
+
+    <div class="help-box">
+      <h3>Help improve MDN</h3>
+      <p>Was this page helpful to you?</p>
+      <button>👍 Yes</button> <button>👎 No</button>
+    </div>
+  </main>
+
+  <!-- RIGHT TOC -->
+  <aside class="toc">
+    <h4>In this article</h4>
+    <ul>
+      <li><a href="#beginner">Beginner's tutorials</a></li>
+      <li><a href="#guides">Guides</a></li>
+      <li><a href="#howto">How to</a></li>
+      <li><a href="#tools">Tools</a></li>
+      <li><a href="#reference">Reference</a></li>
+      <li><a href="#seealso">See also</a></li>
+    </ul>
+  </aside>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-col"><div class="logo">M<span>dn</span></div><p>Your blueprint for a better internet.</p></div>
+    <div class="footer-col"><h5>MDN</h5><a href="#">About</a><a href="#">Blog</a><a href="#">Careers</a></div>
+    <div class="footer-col"><h5>Contribute</h5><a href="#">MDN Community</a><a href="#">Content</a><a href="#">Guidelines</a></div>
+    <div class="footer-col"><h5>Developers</h5><a href="#">Web technologies</a><a href="#">Learn web development</a><a href="#">Tutorials</a></div>
+  </div>
+  <div class="copyright">Portions of this content are © 1998–2026 by individual contributors. Content available under a Creative Commons license.</div>
+</footer>
+
+</body>
+</html>
